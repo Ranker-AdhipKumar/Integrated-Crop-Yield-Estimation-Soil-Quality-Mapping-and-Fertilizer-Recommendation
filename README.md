@@ -3,7 +3,9 @@
 **Course:** Fundamentals of AI Using Agriculture Data Set (3-credit course) — ANNAM.AI – Centre of Excellence, Ministry of Education, Government of India, at IIT Ropar  
 **Student:** Adhip Kumar | **Register Number:** 130003014 | **Class & Roll Number:** F1-04  
 **Institution:** SASTRA Deemed University (1st year)  
-**Google Colab Notebook:** https://colab.research.google.com/drive/1RtuVffe5IwlsikQoD8X4Xx-g7Cj-gXsQ?usp=sharing
+**Google Colab Notebook:** https://colab.research.google.com/drive/1RtuVffe5IwlsikQoD8X4Xx-g7Cj-gXsQ?usp=sharing  
+**Google Drive Folder:** https://drive.google.com/drive/folders/1MjQxG6g4vpzq4P4FbO63h5lCaoOCqzcA?usp=sharing  
+**GitHub Repository:** https://github.com/Ranker-AdhipKumar/Integrated-Crop-Yield-Estimation-Soil-Quality-Mapping-and-Fertilizer-Recommendation
 
 ---
 
