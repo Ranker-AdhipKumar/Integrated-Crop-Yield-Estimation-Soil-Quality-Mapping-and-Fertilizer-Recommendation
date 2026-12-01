@@ -1,0 +1,395 @@
+{
+  "stage1a_shc": {
+    "rows": 1653,
+    "cols": 19,
+    "sub_districts": {
+      "Mawal": 644,
+      "Haveli": 404,
+      "Bhor": 212,
+      "Indapur": 205,
+      "Khed": 186
+    },
+    "k_sweep": [
+      {
+        "k": 2,
+        "inertia": 13409.321005409183,
+        "silhouette": 0.2829114254134717,
+        "calinski_harabasz": 587.7511633057511
+      },
+      {
+        "k": 3,
+        "inertia": 10582.019620335861,
+        "silhouette": 0.3118777028682146,
+        "calinski_harabasz": 592.5909267047753
+      },
+      {
+        "k": 4,
+        "inertia": 8941.145581191342,
+        "silhouette": 0.2902124103324338,
+        "calinski_harabasz": 568.1530701045023
+      },
+      {
+        "k": 5,
+        "inertia": 7915.714139846284,
+        "silhouette": 0.3008729678068118,
+        "calinski_harabasz": 534.395469524304
+      },
+      {
+        "k": 6,
+        "inertia": 6931.034549151867,
+        "silhouette": 0.3479740467541353,
+        "calinski_harabasz": 534.7538514236544
+      },
+      {
+        "k": 7,
+        "inertia": 6423.851081718535,
+        "silhouette": 0.34943745165262835,
+        "calinski_harabasz": 502.17953045265847
+      },
+      {
+        "k": 8,
+        "inertia": 5855.667217942786,
+        "silhouette": 0.34712266698593824,
+        "calinski_harabasz": 494.7212838370948
+      }
+    ],
+    "best_k": 7,
+    "best_silhouette": 0.34943745165262835,
+    "pca_explained_variance": [
+      0.344471004736562,
+      0.17906332145867712
+    ],
+    "cluster_sizes": {
+      "0": 557,
+      "1": 188,
+      "2": 392,
+      "3": 267,
+      "4": 72,
+      "5": 135,
+      "6": 42
+    },
+    "cluster_profiles": {
+      "0": {
+        "Ph": 8.005,
+        "OC": 0.822,
+        "N": 576.477,
+        "P_ord": 2.129,
+        "K_ord": 4.377,
+        "S_ord": 1.0,
+        "Zn_ord": 1.075,
+        "B_ord": 1.592,
+        "Fe_ord": 2.0,
+        "Mn_ord": 1.0,
+        "Cu_ord": 2.0
+      },
+      "1": {
+        "Ph": 6.804,
+        "OC": 0.57,
+        "N": 142.766,
+        "P_ord": 3.191,
+        "K_ord": 2.447,
+        "S_ord": 1.766,
+        "Zn_ord": 1.383,
+        "B_ord": 1.894,
+        "Fe_ord": 1.383,
+        "Mn_ord": 3.0,
+        "Cu_ord": 3.0
+      },
+      "2": {
+        "Ph": 7.718,
+        "OC": 1.103,
+        "N": 304.054,
+        "P_ord": 2.582,
+        "K_ord": 3.401,
+        "S_ord": 2.821,
+        "Zn_ord": 1.441,
+        "B_ord": 1.281,
+        "Fe_ord": 1.985,
+        "Mn_ord": 2.987,
+        "Cu_ord": 2.013
+      },
+      "3": {
+        "Ph": 7.359,
+        "OC": 0.396,
+        "N": 182.506,
+        "P_ord": 2.532,
+        "K_ord": 3.625,
+        "S_ord": 1.045,
+        "Zn_ord": 1.15,
+        "B_ord": 1.76,
+        "Fe_ord": 1.337,
+        "Mn_ord": 1.169,
+        "Cu_ord": 1.94
+      },
+      "4": {
+        "Ph": 7.209,
+        "OC": 0.397,
+        "N": 217.625,
+        "P_ord": 2.917,
+        "K_ord": 3.333,
+        "S_ord": 1.333,
+        "Zn_ord": 2.583,
+        "B_ord": 1.333,
+        "Fe_ord": 1.0,
+        "Mn_ord": 1.667,
+        "Cu_ord": 2.917
+      },
+      "5": {
+        "Ph": 5.389,
+        "OC": 0.624,
+        "N": 145.416,
+        "P_ord": 4.148,
+        "K_ord": 3.03,
+        "S_ord": 1.533,
+        "Zn_ord": 1.222,
+        "B_ord": 2.244,
+        "Fe_ord": 2.741,
+        "Mn_ord": 3.0,
+        "Cu_ord": 3.0
+      },
+      "6": {
+        "Ph": 7.35,
+        "OC": 2.03,
+        "N": 1423.8,
+        "P_ord": 2.0,
+        "K_ord": 3.0,
+        "S_ord": 1.0,
+        "Zn_ord": 1.0,
+        "B_ord": 2.0,
+        "Fe_ord": 3.0,
+        "Mn_ord": 1.0,
+        "Cu_ord": 2.0
+      }
+    },
+    "subdistrict_cluster_pct": {
+      "Bhor": {
+        "0": 0.0,
+        "1": 88.68,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 11.32,
+        "5": 0.0,
+        "6": 0.0
+      },
+      "Haveli": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 97.03,
+        "3": 2.97,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0
+      },
+      "Indapur": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 76.59,
+        "4": 23.41,
+        "5": 0.0,
+        "6": 0.0
+      },
+      "Khed": {
+        "0": 77.42,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 22.58
+      },
+      "Mawal": {
+        "0": 64.13,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 14.91,
+        "4": 0.0,
+        "5": 20.96,
+        "6": 0.0
+      }
+    },
+    "organic_advice_counts": {
+      "FYM": 1382,
+      "Green Manure": 120,
+      "Vermicompost": 95,
+      "Organic Manure": 56
+    },
+    "organic_rf_test_acc": 0.9909365558912386,
+    "organic_rf_test_f1": 0.9819868342309994
+  },
+  "stage1b_fertilizer": {
+    "rows": 99,
+    "cols": 9,
+    "class_counts": {
+      "Urea": 22,
+      "DAP": 18,
+      "28-28": 17,
+      "14-35-14": 14,
+      "20-20": 14,
+      "17-17-17": 7,
+      "10-26-26": 7
+    },
+    "models": [
+      {
+        "model": "Majority Baseline",
+        "cv_accuracy": 0.2158,
+        "cv_macro_f1": 0.0505,
+        "test_accuracy": 0.25,
+        "test_macro_f1": 0.0571
+      },
+      {
+        "model": "Logistic Regression",
+        "cv_accuracy": 0.9367,
+        "cv_macro_f1": 0.8762,
+        "test_accuracy": 1.0,
+        "test_macro_f1": 1.0
+      },
+      {
+        "model": "Decision Tree",
+        "cv_accuracy": 0.9625,
+        "cv_macro_f1": 0.919,
+        "test_accuracy": 0.95,
+        "test_macro_f1": 0.9238
+      },
+      {
+        "model": "Random Forest",
+        "cv_accuracy": 0.9375,
+        "cv_macro_f1": 0.8876,
+        "test_accuracy": 1.0,
+        "test_macro_f1": 1.0
+      },
+      {
+        "model": "Gradient Boosting",
+        "cv_accuracy": 0.9358,
+        "cv_macro_f1": 0.9014,
+        "test_accuracy": 0.95,
+        "test_macro_f1": 0.9584
+      }
+    ],
+    "best_model": "Random Forest"
+  },
+  "stage2_crop_yield": {
+    "rows": 19689,
+    "cols": 13,
+    "unique_crops": 55,
+    "unique_states": 30,
+    "unique_seasons": 6,
+    "year_range": [
+      1997,
+      2020
+    ],
+    "coconut_median_yield": 8466.32,
+    "non_coconut_median_yield": 1.02,
+    "all_crops_models": [
+      {
+        "model": "Mean Baseline",
+        "train_r2": 0.0,
+        "test_r2": -0.0,
+        "test_rmse": 895.1205,
+        "test_mae": 149.8645
+      },
+      {
+        "model": "Ridge Regression (log1p)",
+        "train_r2": 0.7801,
+        "test_r2": 0.7649,
+        "test_rmse": 434.0596,
+        "test_mae": 33.4934
+      },
+      {
+        "model": "Decision Tree",
+        "train_r2": 0.9904,
+        "test_r2": 0.9607,
+        "test_rmse": 177.3755,
+        "test_mae": 11.7905
+      },
+      {
+        "model": "Random Forest",
+        "train_r2": 0.99,
+        "test_r2": 0.9645,
+        "test_rmse": 168.632,
+        "test_mae": 12.1036
+      },
+      {
+        "model": "HistGradientBoosting (log1p)",
+        "train_r2": 0.8446,
+        "test_r2": 0.3275,
+        "test_rmse": 734.058,
+        "test_mae": 33.7255
+      }
+    ],
+    "best_all_crops_model": "Random Forest",
+    "metric_ton_models": [
+      {
+        "model": "Mean Baseline",
+        "train_r2": 0.0,
+        "test_r2": -0.0009,
+        "test_rmse": 12.5736,
+        "test_mae": 5.6718
+      },
+      {
+        "model": "Ridge Regression (log1p)",
+        "train_r2": 0.3851,
+        "test_r2": 0.6974,
+        "test_rmse": 6.9137,
+        "test_mae": 2.1269
+      },
+      {
+        "model": "Decision Tree",
+        "train_r2": 0.6842,
+        "test_r2": 0.7133,
+        "test_rmse": 6.7291,
+        "test_mae": 1.4778
+      },
+      {
+        "model": "Random Forest",
+        "train_r2": 0.8094,
+        "test_r2": 0.7723,
+        "test_rmse": 5.9979,
+        "test_mae": 1.1691
+      },
+      {
+        "model": "HistGradientBoosting (log1p)",
+        "train_r2": 0.5456,
+        "test_r2": 0.8759,
+        "test_rmse": 4.4283,
+        "test_mae": 1.2703
+      }
+    ],
+    "best_metric_ton_model": "HistGradientBoosting (log1p)",
+    "temporal_split_rf": {
+      "r2": 0.5625,
+      "rmse": 9.5298,
+      "mae": 1.5401
+    },
+    "permutation_importance": {
+      "Pesticide_per_Ha": -0.0004,
+      "Log_Area": 0.0,
+      "Fertilizer_per_Ha": 0.0011,
+      "Crop_Year": 0.0075,
+      "Season": 0.0151,
+      "Annual_Rainfall": 0.0508,
+      "Pesticide": 0.0675,
+      "Fertilizer": 0.1,
+      "State": 0.1001,
+      "Area": 0.1049,
+      "Crop": 1.3324
+    },
+    "whatif_rice_maharashtra": {
+      "60_kg_ha": {
+        "min_pred": 1.298,
+        "max_pred": 1.435,
+        "mean_pred": 1.335
+      },
+      "120_kg_ha": {
+        "min_pred": 1.414,
+        "max_pred": 1.59,
+        "mean_pred": 1.454
+      },
+      "180_kg_ha": {
+        "min_pred": 1.452,
+        "max_pred": 1.597,
+        "mean_pred": 1.486
+      }
+    }
+  }
+}

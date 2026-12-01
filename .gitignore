@@ -1,0 +1,9 @@
+# Ignore temporary Word lock files and old v1 draft
+~$*
+ANNAM_AI_Project_Report_Adhip_Kumar.docx
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
